@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  background-color: #f2f2f2;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.busca {
+  flex-grow: 1;
+}
+
+.busca input {
+  width: 100%;
+  padding: 8px;
+}
+
+.acoes {
+  display: flex;
+  gap: 10px;
+}
+
+.icone-busca,
+.menu-hamburguer {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .busca {
+    display: none;
+  }
+
+  .acoes {
+    display: none;
+  }
+
+  .icone-busca,
+  .menu-hamburguer {
+    display: block;
+  }
+}

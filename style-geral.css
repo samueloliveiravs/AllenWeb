@@ -1,0 +1,33 @@
+.pai {
+    background-color: blue;
+    height: 1000px;
+    display: grid;
+    row-gap: 10px;
+    column-gap: 20px;
+    grid-auto-flow: row;
+}
+
+.card {
+    background-color: red;
+}
+
+
+
+@media (min-width: 400px) {
+    .pai {
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+@media (min-width: 600px) {
+    .pai {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 800px) {
+    .pai {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
